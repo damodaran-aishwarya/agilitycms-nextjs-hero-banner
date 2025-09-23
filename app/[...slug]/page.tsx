@@ -82,6 +82,7 @@ export default async function Page({ params }: PageProps) {
 
 	const agilityData = await getAgilityPage({ params });
 	if (!agilityData.page) notFound();
+	console.log('Agility Data', agilityData);
 
 	const AgilityPageTemplate = getPageTemplate(agilityData.pageTemplateName || "");
 
